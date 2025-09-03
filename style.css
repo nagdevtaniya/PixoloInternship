@@ -386,3 +386,99 @@ input::placeholder {
         margin: 10px;
     }
 }
+@media screen and (max-width: 440px) {
+    .info-cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px; 
+        margin: 20px 0;
+        justify-items: center;
+    }
+
+    /* Make cards smaller for better fit */
+    .card {
+        width: 120px;
+        height: 140px;
+        padding: 8px;
+    }
+
+    .card img {
+        width: 22px;
+        max-height: 50px;
+    }
+
+    .card p {
+        font-size: 12px;
+        line-height: 1.2;
+    }
+
+    /* Adjust card rotations for better alignment */
+    .card.rotate-1 {
+        transform: rotate(-7deg);
+        top: 5px;
+        left: 10px;
+    }
+    .card.rotate-1 img {
+        transform: rotate(7deg);
+    }
+
+    .card.rotate-2 {
+        transform: rotate(8deg);
+        left: 5px;
+        bottom: 3px;
+    }
+    .card.rotate-2 img {
+        transform: rotate(-8deg);
+    }
+
+    .card.rotate-3 {
+        transform: rotate(10deg);
+        top: 3px;
+        right: 5px;
+    }
+    .card.rotate-3 img {
+        transform: rotate(-10deg);
+    }
+
+    .card.rotate-4 {
+        transform: rotate(-8deg);
+        bottom: 3px;
+        right: 5px;
+    }
+    .card.rotate-4 img {
+        transform: rotate(8deg);
+    }
+
+    /* Make "Click on a Button" text smaller */
+    .click-card p {
+        font-size: 18px;
+    }
+
+    /* Make contact form inputs full width */
+    .contact-form input,
+    .contact-form textarea {
+        width: 100%;
+        font-size: 13px;
+    }
+
+    /* Reduce button size slightly */
+    .contact-form button {
+        padding: 10px 30px;
+        font-size: 14px;
+    }
+}
+@media screen and (max-width: 410px) {
+    .container{
+        padding: 0px;
+    }
+    .card.rotate-3{
+        top: 20px;
+    }
+    .card.rotate-4 {
+        /* transform: rotate(-8deg); */
+        /* bottom: 3px; */
+        /* right: 15px; */
+        left: 10px;
+    }
+
+}
+
