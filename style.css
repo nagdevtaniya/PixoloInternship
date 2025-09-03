@@ -1,0 +1,388 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+html{
+    overflow-x: hidden;
+}
+/* For Chrome, Edge, and Safari */
+.container::-webkit-scrollbar {
+    display: none;
+}
+
+/* For Firefox */
+.container {
+    scrollbar-width: none; /* hides scrollbar */
+}
+
+/* For IE & Edge Legacy */
+.container {
+    -ms-overflow-style: none;
+}
+
+/* Purple Background Shape */
+.page-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: white;
+    z-index: -1;
+
+    border-radius: 120px;        
+    /* outline: 120px solid #430897;  */
+    box-shadow: 0 0 0 120px #430897;
+    box-sizing: border-box;   
+}
+body {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+    overflow: hidden; /* prevent body scroll */
+}
+
+.container {
+    max-height: 90vh;
+    overflow-y: auto;
+    padding-right: 15px; /* avoid scrollbar overlap */
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    background: white;
+    border-radius: 30px;
+    padding: 30px 40px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.header .icon {
+    width: 40px;
+    margin-bottom: 10px;
+}
+
+.header h2 {
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.header .subtitle {
+    font-size: 18px;
+    color: #666;
+}
+
+.header .subtitle span {
+    color: #6332A9;
+    font-weight: bold;
+}
+
+/* Main Content Layout */
+.content {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* Contact Form */
+.contact-form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 300px;
+}
+
+.contact-form label {
+    font-weight: 600;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border: none;
+    border-bottom: 2px solid black;
+    outline: none;
+    font-size: 14px;
+    width: 90%;
+}
+
+.msg{
+    padding-bottom: 25px;
+}
+
+textarea::placeholder {
+  color: #d1cdcd;
+  opacity: 1;
+  position: relative;
+  top: 2px; /* pushes placeholder down to align with underline */
+}
+
+input::placeholder {
+  color: #d1cdcd;  /* Change placeholder color */
+  opacity: 1;   /* Ensures color is not faded in some browsers */
+}
+
+
+/* Remove unwanted arrow from textarea */
+.contact-form textarea {
+    resize: none;
+    overflow-y: auto;
+}
+
+/* Submit Button Wrapper */
+.submit-wrapper {
+    margin-top: 15px;
+    display: flex;
+    justify-content:center; /* Keep button on left */
+}
+
+/* Submit Button */
+.contact-form button {
+    padding: 12px 40px;
+    background: #430897;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+    margin: 20px;
+}
+
+.contact-form button:hover {
+    background: #5b00c2;
+    transform: scale(1.05);
+}
+
+/* Info Cards */
+.info-cards {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    justify-items: center;
+    min-width: 280px;
+    margin-top: 10px;
+}
+
+.card {
+    width: 150px;
+    height: 190px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* pushes img up and p down */
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+    padding: 10px; /* keeps text from literally touching edge */
+    /* margin: 10px; */
+}
+
+.card img {
+    width: 30px;
+    object-fit: contain;
+    max-height: 100px;
+    margin-top: auto; /* helps keep it centered */
+    margin-bottom: auto;
+    align-self: center;
+}
+
+.card p {
+    margin: 0 0 0 0; /* small gap from bottom */
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.4;
+    color: white;
+    align-self:flex-start;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* "Click on a Button" Styling */
+.click-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; 
+    align-items: start;
+    padding: 0;
+}
+.click-card p {
+    color: white;
+    letter-spacing: 0.5px;
+    font-size: 26px;          /* Larger font size */
+    font-weight: 600;
+    margin: 10px;            /* remove default margins */
+    line-height: 1;       /* no extra spacing between lines */
+    text-align: left;     /* left align */
+}
+
+
+
+/* Card Colors */
+.purple {
+    background-color: #6332A9;
+}
+.blue {
+    background-color: #7DD4E8;
+}
+.yellow {
+    background-color: #F1C935;
+    color: #222;
+}
+.green {
+    background-color: #98D431;
+    color: #222;
+}
+
+/* Card Rotations */
+.card.rotate-1 {
+    transform: rotate(-10deg);
+    position: relative;
+    top: 20px;
+    left: 55px;
+}
+.card.rotate-1 img {
+    transform: rotate(10deg);
+}
+
+.card.rotate-2 {
+    transform: rotate(12deg);
+    position: relative;
+    left: 20px;
+    bottom: 8px;
+}
+.card.rotate-2 img {
+    transform: rotate(-12deg);
+}
+.card.rotate-3 {
+    transform: rotate(18deg);
+    position: relative;
+    top: 13px;
+    right: 10px;
+}
+.card.rotate-3 img {
+    transform: rotate(-23deg);
+}
+.card.rotate-4 {
+    transform: rotate(-13deg);
+    position: relative;
+    bottom: 10px;
+    right: 25px;
+}
+.card.rotate-4 img {
+    transform: rotate(10deg);
+}
+/* Responsive Design */
+@media screen and (max-width: 1100px) {
+    .card{
+        width: 135px;
+        height: 170px;
+    }
+    .card p{
+        font-size: 14px;
+    }
+    .card.rotate-1 {
+        top: 25px;
+        left: 35px;
+    }
+    .card.rotate-2 {
+        bottom: 20px;
+    }
+    .card.rotate-4 {
+        bottom: 20px;
+        right: 15px;
+    }
+    .click-card p{
+        font-size: 24px;
+    }
+}
+
+@media screen and (max-width: 930px) {
+    .card.rotate-1 {
+        top: 25px;
+        left: 22px;
+    }
+}
+
+@media screen and (max-width: 850px) {
+    .card{
+        width: 120px;
+        height: 150px;
+    }
+    .card p{
+        font-size: 12px;
+    }
+    .card img{
+        width: 25px;
+    }
+    .card.rotate-1 {
+        top: 25px;
+        left: 15px;
+    }
+    .card.rotate-2 {
+        bottom: 10px;
+    }
+    .card.rotate-3 {
+        bottom: 30px;
+        right: 15px;
+    }
+    .card.rotate-4 {
+        bottom: 25px;
+        right: 15px;
+    }
+    .click-card p{
+        font-size: 22px;
+    }
+}
+
+@media screen and (max-width: 760px) {
+    .content {
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+
+    .contact-form {
+        width: 100%;
+    }
+
+    .info-cards {
+        grid-template-columns: repeat(2, 140px);
+        gap: 15px;
+        margin: 65px;
+    }
+    .card.rotate-1 {
+        right: 65px;
+    }
+    .card.rotate-3 {
+        top: 50px;
+        right: 0;
+    }
+    .card.rotate-4 {
+        top: 20px;
+        left: 15px;
+    }
+}
+@media screen and (max-width: 550px) {
+    .info-cards{
+        margin: 10px;
+    }
+}
